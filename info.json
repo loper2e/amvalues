@@ -1,0 +1,13 @@
+[
+  { "name": "Bat Dragon", "normal": 120, "ride": 130, "fly": 135, "flyRide": 150, "neon": 350, "mega": 1100 },
+  { "name": "Shadow Dragon", "normal": 140, "ride": 155, "fly": 160, "flyRide": 175, "neon": 420, "mega": 1250 },
+  { "name": "Giraffe", "normal": 80, "ride": 85, "fly": 90, "flyRide": 95, "neon": 250, "mega": 750 },
+  { "name": "Frost Dragon", "normal": 55, "ride": 60, "fly": 65, "flyRide": 70, "neon": 160, "mega": 500 },
+  { "name": "Owl", "normal": 45, "ride": 50, "fly": 55, "flyRide": 60, "neon": 120, "mega": 380 },
+  { "name": "Parrot", "normal": 35, "ride": 38, "fly": 40, "flyRide": 45, "neon": 110, "mega": 330 },
+  { "name": "Crow", "normal": 28, "ride": 30, "fly": 32, "flyRide": 35, "neon": 85, "mega": 270 },
+  { "name": "Evil Unicorn", "normal": 30, "ride": 33, "fly": 35, "flyRide": 38, "neon": 90, "mega": 280 },
+  { "name": "Arctic Reindeer", "normal": 12, "ride": 14, "fly": 15, "flyRide": 16, "neon": 40, "mega": 110 },
+  { "name": "Turtle", "normal": 6, "ride": 7, "fly": 8, "flyRide": 9, "neon": 22, "mega": 65 },
+  { "name": "Kangaroo", "normal": 6, "ride": 7, "fly": 8, "flyRide": 9, "neon": 25, "mega": 70 }
+]

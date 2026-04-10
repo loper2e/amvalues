@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adopt Me Value Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>𝓐𝓭𝓸𝓹𝓽 𝓜𝓮 𝓣𝓻𝓪𝓭𝓲𝓷𝓰 𝓒𝓪𝓵𝓬𝓾𝓵𝓪𝓽𝓸𝓻 💖 </h1>
+
+  <div class="trade" style="display: flex; flex-direction: column;">
+
+  <h2 id="result"></h2>
+
+   <div style="display: flex; justify-content: center;  height: 100%; align-items: center; text-align: center;">
+     <!-- YOUR SIDE -->
+    <div class="side" style="margin: 20px;">
+      <h2>You Offer</h2>
+
+      <select id="yourPet" onchange="updatePreview('your')"></select>
+
+      <div class="options">
+        <label><input type="checkbox" id="yourRide" onchange="updatePreview('your')"> Ride</label>
+        <label><input type="checkbox" id="yourFly" onchange="updatePreview('your')"> Fly</label>
+      </div>
+
+      <div class="options">
+        <label><input type="radio" name="yourForm" value="normal" checked onchange="updatePreview('your')"> Normal</label>
+        <label><input type="radio" name="yourForm" value="neon" onchange="updatePreview('your')"> Neon</label>
+        <label><input type="radio" name="yourForm" value="mega" onchange="updatePreview('your')"> Mega</label>
+      </div>
+
+      <p>Value: <span id="yourPreview">0</span></p>
+
+      <button onclick="addPet('your')">Add Pet</button>
+
+      <div id="yourPets"></div>
+      <p>Total: <span id="yourTotal">0</span></p>
+    </div>
+
+    <!-- THEIR SIDE -->
+    <div class="side" style="margin: 20px">
+      <h2>You Get</h2>
+
+      <select id="theirPet" onchange="updatePreview('their')"></select>
+
+      <div class="options">
+        <label><input type="checkbox" id="theirRide" onchange="updatePreview('their')"> Ride</label>
+        <label><input type="checkbox" id="theirFly" onchange="updatePreview('their')"> Fly</label>
+      </div>
+
+      <div class="options">
+        <label><input type="radio" name="theirForm" value="normal" checked onchange="updatePreview('their')"> Normal</label>
+        <label><input type="radio" name="theirForm" value="neon" onchange="updatePreview('their')"> Neon</label>
+        <label><input type="radio" name="theirForm" value="mega" onchange="updatePreview('their')"> Mega</label>
+      </div>
+
+      <p>Value: <span id="theirPreview">0</span></p>
+
+      <button onclick="addPet('their')">Add Pet</button>
+
+      <div id="theirPets"></div>
+      <p>Total: <span id="theirTotal">0</span></p>
+    </div>
+   </div>
+
+    <button class="calc" onclick="calculate()">Check Trade</button>
+
+  </div>
+
+<p class="copyright">
+  © 2026 Developed BY @Lara. All rights reserved.
+</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

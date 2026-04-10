@@ -1,0 +1,186 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #ffd1dc, #ffe6f0);
+  color: #333;
+}
+
+/* APP WRAPPER */
+.app {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HEADER (TOP, NOT CENTERED VERTICALLY) */
+h1 {
+  width: 100%;
+  text-align: center;
+  margin: 20px 0 10px 0;
+  font-size: 28px;
+  color: #ff3f8e;
+}
+
+/* WRAPS EVERYTHING BELOW HEADER */
+.trade {
+  flex: 1; /* takes remaining space */
+  display: flex;
+  justify-content: center;
+  align-items: center; /* THIS is what centers vertically */
+  gap: 25px;
+}
+
+/* GLASS CARDS */
+.side {
+  width: 320px;
+  padding: 18px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.25);
+  transition: 0.3s;
+}
+
+.side:hover {
+  transform: translateY(-3px);
+}
+
+/* DROPDOWN */
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-bottom: 10px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #ff4d88, #ff85b3);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(255, 77, 136, 0.4);
+}
+
+/* PET LIST */
+.pet {
+  background: #ffe3ee;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* RESULT */
+#result {
+  margin-top: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #ff2f7a;
+}
+
+/* OPTIONS */
+.options {
+  display: flex;
+  justify-content: space-around;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ff4d88;
+  border-radius: 5px;
+  cursor: pointer;
+  position: relative;
+  margin-right: 5px;
+}
+
+input[type="checkbox"]:checked {
+  background: #ff4d88;
+  border-color: #ff4d88;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✔";
+  position: absolute;
+  top: -2px;
+  left: 2px;
+  font-size: 14px;
+  color: white;
+}
+
+/* RADIO */
+input[type="radio"] {
+  accent-color: #ff4d88;
+  transform: scale(1.1);
+}
+
+/* CENTER BUTTON UNDER BOXES */
+.calc {
+  margin-top: 20px;
+
+  width: 220px;
+  padding: 12px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #ff4d88, #ff85b3);
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.2s;
+
+  /* THIS centers it */
+  align-self: center;
+}
+
+.calc:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 77, 136, 0.4);
+}
+
+.copyright {
+  margin-top: 30px;
+  font-size: 12px;
+  color: rgba(133, 0, 122, 0.884);
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+  .trade {
+    flex-direction: column;
+  }
+}
